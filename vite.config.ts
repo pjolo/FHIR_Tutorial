@@ -5,6 +5,9 @@ import { syncCatalog } from "./scripts/sync-catalog.ts";
 import { resolve } from "node:path";
 
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS
+    ? `/${process.env.GITHUB_REPOSITORY?.split("/")[1] ?? "FHIR_Tutorial"}/`
+    : "/",
   plugins: [
     react(),
     {

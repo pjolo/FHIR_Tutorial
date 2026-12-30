@@ -18,6 +18,10 @@ npm run catalog:sync
 
 Der Befehl erzeugt `src/data/resources.json` aus den offiziellen HL7-R4/R6-Ressourcenindizes und Kernpaketen, den Beispielarchiven der FHIR-Spezifikationen und dem CH-Core-Paket. R6 wird als versionierter Snapshot aus dem offiziellen FHIR-Paketregister bezogen und ist kein finaler normativer Release. CH-Core-Profilzuordnungen stammen aus CH Core 7.0.0.
 
+## GitHub Pages
+
+Das Deployment wird bei jedem Push auf `main` automatisch über GitHub Actions erstellt und veröffentlicht. Einmalig in GitHub unter **Settings → Pages → Build and deployment** als Quelle **GitHub Actions** auswählen. Für dieses Repository ist die Projektseite unter `https://pjolo.github.io/FHIR_Tutorial/` vorgesehen.
+
 ## Checks
 
 ```sh

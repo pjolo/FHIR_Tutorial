@@ -32,7 +32,7 @@ import {
   X,
 } from "lucide-react";
 import "./App.css";
-import { getRecommendationMatches } from "../scripts/recommendation-search.ts";
+import { getRecommendationMatches } from "./recommendation-search.ts";
 
 type FhirVersion = "R4" | "R6";
 type View = "overview" | "course" | "catalog" | "compare" | "playground";
@@ -635,7 +635,7 @@ function App() {
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch("/data/resources.json", {
+    fetch(`${import.meta.env.BASE_URL}data/resources.json`, {
       signal: controller.signal,
       cache: "no-cache",
     })
